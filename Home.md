@@ -1,7 +1,7 @@
 
 Welcome to the AssistDeploy wiki!
 
-https://sabin.io/blog/assist-deploy-is-available-on-github/
+I've written a post about [Assist Deploy](https://sabin.io/blog/assist-deploy-is-available-on-github/) being released.
 
 [Add-IscProperty](Add-IscProperty)
 
