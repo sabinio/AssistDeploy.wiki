@@ -1,4 +1,33 @@
-Welcome to the AssistDeploy wiki!
-most, if not all information will appear as blog posts on the company website. There is also the readme, which is packaged in each nuget file, and the documentation in the header of each function. Unless there is a real clamouring for a wiki I'll just link blog posts here.
 
+Welcome to the AssistDeploy wiki!
 https://sabin.io/blog/assist-deploy-is-available-on-github/
+
+[Add-IscProperty.md](\\Add-IscProperty.md.md)
+[Connect-SsisdbSql.md](\\Connect-SsisdbSql.md.md)
+[Disconnect-SsisdbSql.md](\\Disconnect-SsisdbSql.md.md)
+[Edit-SsisEnvironmentName.md](\\Edit-SsisEnvironmentName.md.md)
+[Get-SsisAsJson.md](\\Get-SsisAsJson.md.md)
+[Get-SsisProjectLsn.md](\\Get-SsisProjectLsn.md.md)
+[Get-VariableByType.md](\\Get-VariableByType.md.md)
+[Import-Json.md](\\Import-Json.md.md)
+[Invoke-ValidateSsisProject.md](\\Invoke-ValidateSsisProject.md.md)
+[New-IscProperties.md](\\New-IscProperties.md.md)
+[New-ssisVariable.md](\\New-ssisVariable.md.md)
+[Publish-SsisEnvironment.md](\\Publish-SsisEnvironment.md.md)
+[Publish-SsisEnvironmentReference.md](\\Publish-SsisEnvironmentReference.md.md)
+[Publish-SsisFolder.md](\\Publish-SsisFolder.md.md)
+[Publish-SsisIspac.md](\\Publish-SsisIspac.md.md)
+[Publish-SsisVariables.md](\\Publish-SsisVariables.md.md)
+[Set-EnvironmentVariableProperty.md](\\Set-EnvironmentVariableProperty.md.md)
+[Set-EnvironmentVariableProtection.md](\\Set-EnvironmentVariableProtection.md.md)
+[Set-EnvironmentVariableValue.md](\\Set-EnvironmentVariableValue.md.md)
+[Set-IscProperty.md](\\Set-IscProperty.md.md)
+[Set-ObjectParameterValue.md](\\Set-ObjectParameterValue.md.md)
+[Test-CurrentPermissions.md](\\Test-CurrentPermissions.md.md)
+[Test-Json.md](\\Test-Json.md.md)
+[Test-ProjectParamsMatch.md](\\Test-ProjectParamsMatch.md.md)
+[Test-Variable.md](\\Test-Variable.md.md)
+[Test-VariablesForPublishProfile.md](\\Test-VariablesForPublishProfile.md.md)
+[Unpublish-SsisDeployment.md](\\Unpublish-SsisDeployment.md.md)
+[Unpublish-SsisEnvironment.md](\\Unpublish-SsisEnvironment.md.md)
+[Unpublish-SsisEnvironmentReference.md](\\Unpublish-SsisEnvironmentReference.md.md)
